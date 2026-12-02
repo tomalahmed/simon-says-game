@@ -8,7 +8,8 @@ Watch the color sequence, repeat it, and see how many rounds you can remember as
 
 [Play Simon Says](https://simonsays-braingame.netlify.app/)
 
-<img width="1167" height="827" alt="image" src="https://github.com/user-attachments/assets/7f13c238-0980-450c-8078-7b5682af7843" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/502a3a04-1908-415c-bba2-e6a8fd81cbc0" />  <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/1ec21817-ada2-4919-a2ce-f81a76727e8f" />
+
 
 
 ## Features
