@@ -38,9 +38,116 @@ body {
   z-index: 1;
 }
 
+.site-footer {
+  position: fixed;
+  right: 0;
+  bottom: 1rem;
+  left: 0;
+  z-index: 1;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+  color: var(--green-glow);
+}
+
 header {
+  position: relative;
   text-align: center;
   margin-bottom: 2rem;
+}
+
+.help-menu {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 30;
+}
+
+.help-trigger {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border: 1px solid #555;
+  border-radius: 50%;
+  color: #aaa;
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.help-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.help-trigger svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.help-menu:hover .help-trigger,
+.help-menu:focus-within .help-trigger,
+.help-menu[open] .help-trigger {
+  border-color: var(--green-glow);
+  background: rgba(0, 255, 115, 0.08);
+  color: var(--green-glow);
+}
+
+.help-tooltip {
+  display: block;
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  right: 0;
+  width: min(280px, calc(100vw - 2rem));
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(0, 255, 115, 0.35);
+  border-radius: 12px;
+  background: #1b1f1d;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  color: #ddd;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+}
+
+.help-menu:hover .help-tooltip,
+.help-menu:focus-within .help-tooltip,
+.help-menu[open] .help-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.help-tooltip h2 {
+  margin-bottom: 0.65rem;
+  color: var(--green-glow);
+  font-size: 1rem;
+}
+
+.help-tooltip ol {
+  padding-left: 1.2rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.help-tooltip li + li {
+  margin-top: 0.35rem;
 }
 
 h1 {

@@ -1,72 +1,89 @@
-# Simon Says Game
+# Simon Says
 
-A neon-themed Simon Says memory game built with vanilla JavaScript and Vite.
+A neon-inspired take on the classic Simon Says memory game, built with vanilla JavaScript and Vite.
+
+Watch the color sequence, repeat it, and see how many rounds you can remember as the game speeds up.
+
+## Play Online
+
+[Play Simon Says](https://simonsays-braingame.netlify.app/)
 
 ## Features
 
-- Classic Simon sequence gameplay (watch, remember, repeat)
-- Four color pads with sound feedback
-- Dynamic speed increase as rounds progress
-- Score and best-score tracking (saved in `localStorage`)
-- Game-over overlay with `Try Again` restart flow
-- Custom game-over sound using `src/assets/faaah.mp3`
-
-## Tech Stack
-
-- JavaScript (ES modules)
-- HTML/CSS
-- Vite
-- Web Audio API + HTML audio element
-
-## Project Structure
-
-- `index.html` - Main game layout and UI elements
-- `src/main.js` - App bootstrap
-- `src/game.js` - Core game state and gameplay logic
-- `src/audio.js` - Tone generation and game-over audio playback
-- `src/style.css` - Styling and responsive layout
-- `src/assets/faaah.mp3` - Game-over sound asset
+- Classic Simon Says gameplay with four colored pads
+- Synthesized tones for each pad and a game-over sound
+- Increasing pace as the sequence grows
+- Current score and best score tracking
+- Best score saved locally in your browser
+- Responsive layout for desktop and mobile
 
 ## Getting Started
 
-### Prerequisites
+### Requirements
 
-- Node.js 18+ (recommended)
+- [Node.js](https://nodejs.org/) 20.19+ or 22.12+
 - npm
 
-### Install
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-### Run in development
+### Start the development server
 
 ```bash
 npm run dev
 ```
 
-### Build for production
+Open the local URL printed in your terminal.
+
+### Build and preview
 
 ```bash
 npm run build
-```
-
-### Preview production build
-
-```bash
 npm run preview
 ```
 
-## How To Play
+The production build is generated in `dist/`.
 
-1. Press `START`.
-2. Watch the color sequence.
-3. Repeat the sequence by clicking/tapping the colored pads.
-4. If you make a mistake, the game-over screen appears.
-5. Press `Try Again` to restart immediately.
+## How to Play
+
+1. Select **Start**.
+2. Watch and listen to the sequence.
+3. Repeat it by selecting the colored pads in the same order.
+4. Each completed sequence adds another color and increases the pace.
+5. If you make a mistake, select **Try Again** to start a new game.
+
+## Tech Stack
+
+- JavaScript (ES modules)
+- HTML and CSS
+- [Vite](https://vite.dev/)
+- Web Audio API and HTML audio
+
+## Project Structure
+
+```text
+.
+├── index.html
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+└── src/
+    ├── assets/
+    │   └── faaah.mp3
+    ├── audio.js
+    ├── game.js
+    ├── main.js
+    └── style.css
+```
 
 ## Notes
 
-- Audio starts after user interaction due to browser autoplay policies.
-- Best score is stored in your browser, so clearing site data resets it.
+- Audio playback starts after your first interaction, as required by browser autoplay policies.
+- Your best score is stored in browser `localStorage`; clearing site data resets it.
+
+---
+
+Made by [natomal.me](https://natomal.me)

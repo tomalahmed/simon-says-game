@@ -11,6 +11,24 @@
     <div id="app">
       <div class="game-container">
         <header>
+          <details class="help-menu">
+            <summary class="help-trigger" aria-label="How to play" aria-describedby="how-to-play">
+              <svg aria-hidden="true" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M9.8 9a2.3 2.3 0 1 1 3.8 1.7c-1 .9-1.6 1.2-1.6 2.8M12 17h.01" />
+              </svg>
+            </summary>
+            <div class="help-tooltip" id="how-to-play" role="tooltip">
+              <h2>How to play</h2>
+              <ol>
+                <li>Press <strong>Start</strong> to begin.</li>
+                <li>Watch and listen to the color sequence.</li>
+                <li>Repeat it by tapping the same pads in order.</li>
+                <li>Each round adds a color and gets faster.</li>
+                <li>A wrong color ends the game. Choose <strong>Try Again</strong> to restart.</li>
+              </ol>
+            </div>
+          </details>
           <h1>SIMON SAYS</h1>
           <div class="score-display">
             <span>SCORE: <span id="current-score">0</span></span>
@@ -36,6 +54,9 @@
         </div>
       </div>
     </div>
+    <footer class="site-footer">
+      <a href="https://natomal.me">@natomal</a>
+    </footer>
     <script type="module" src="/src/main.js"></script>
     <!-- Background elements for visual flair -->
     <div class="bg-glow"></div>
