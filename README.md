@@ -8,6 +8,9 @@ Watch the color sequence, repeat it, and see how many rounds you can remember as
 
 [Play Simon Says](https://simonsays-braingame.netlify.app/)
 
+<img width="1167" height="827" alt="image" src="https://github.com/user-attachments/assets/7f13c238-0980-450c-8078-7b5682af7843" />
+
+
 ## Features
 
 - Classic Simon Says gameplay with four colored pads
